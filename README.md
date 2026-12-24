@@ -1,73 +1,90 @@
-# ☀️ SolarSync – Smart Solar Battery Compensation System
+# ☀️ SolarSync
+### Smart Solar Battery Compensation System
 
-## 📌 Project Overview
+![SolarSync Prototype](Images/SolarSync_Final_Prototype.jpeg)
 
-SolarSync is a smart solar battery compensation system designed to explore continuous power delivery through a dual-battery architecture.
+## 📌 About the Project
 
-The system uses a main battery to supply the electrical load while a storage battery provides a compensation mechanism. An ESP32-based monitoring system is used to monitor battery conditions and provide remote monitoring capabilities.
+SolarSync is an engineering project focused on smart energy management using solar power and a dual-battery compensation architecture.
+
+The system is designed to maintain continuous power delivery to an electrical load using a Main Battery and a Storage Battery, supported by an ESP32-based monitoring system.
 
 ## 🎯 Project Objectives
 
-- Explore uninterrupted power supply using a dual-battery architecture.
-- Improve battery energy management.
-- Integrate solar energy with electronic control circuits.
+- Develop a dual-battery compensation concept.
+- Explore continuous power delivery.
+- Integrate solar energy with battery management.
 - Monitor battery conditions using ESP32.
-- Develop an IoT-based monitoring interface.
+- Provide remote monitoring through an IoT dashboard.
 
-## ⚙️ System Components
+## ⚙️ Hardware Components
 
 - ESP32 DevKit V1
 - Lithium-Ion Batteries (3.7V)
 - Solar Panel
-- Battery Charging Modules (TP4056)
+- TP4056 Charging Modules
 - DC-DC Boost Converters
 - MOSFET Switching Circuit
 - Voltage Divider Circuits
 - Protection Components
 - LED Indicators and Buzzer
 
-## 🧠 Technologies Used
+## 💻 Technologies & Tools
 
-- Embedded Systems
-- ESP32
 - C/C++
+- Arduino IDE
+- ESP32
 - IoT Monitoring
-- Electronic Circuit Design
-- PCB Prototyping
-- Battery Management
+- Proteus
+- PCB Design
+- Electronic Circuit Prototyping
 
-## 🔧 Development Process
+## 🔄 System Architecture
 
-1. System concept and architecture design.
-2. Electronic circuit design.
-3. Component selection and integration.
-4. PCB design and prototyping.
-5. ESP32 programming and monitoring development.
-6. Hardware assembly and testing.
+The project is based on three main sections:
 
-## 👨‍💻 My Contributions
+1. **Power Management:** Handles the main and storage battery paths.
+2. **Compensation Circuit:** Explores transferring energy from the storage battery to support the main battery.
+3. **Monitoring System:** Uses ESP32 to monitor battery voltage and communicate system information to an IoT dashboard.
 
-- Contributed to the project concept and initial system design.
-- Worked on ESP32 programming and monitoring.
-- Participated in electronic circuit design.
-- Contributed to PCB development and hardware integration.
-- Helped organize project development and documentation.
+## 👨‍💻 My Role & Contributions
 
-## 🧪 Project Status
+My responsibilities included:
 
-A physical prototype was assembled and individual circuit stages were tested. Full system integration and reliable operation remain under development.
+- Contributing to the project concept and initial system design.
+- Developing ESP32 monitoring code.
+- Working on the IoT dashboard.
+- Participating in electronic circuit design.
+- Organizing project development and documentation.
+- Participating in hardware testing and troubleshooting.
 
-## 👥 Team Project
+## 🧪 Development & Testing
 
-Developed collaboratively as an engineering project.
+The project went through several development stages:
+
+- Initial circuit design and simulation.
+- Breadboard prototyping.
+- PCB design and fabrication.
+- Hardware assembly and soldering.
+- Individual circuit testing.
+- System integration and troubleshooting.
+
+**Current Status:** A physical prototype has been assembled. Individual circuit sections have been tested, while full system integration and reliable operation remain under development.
 
 ## 🚀 Future Improvements
 
-- Improve system integration and reliability.
-- Enhance battery monitoring accuracy.
-- Develop a more advanced IoT dashboard.
-- Improve battery protection and power management.
+- Complete system integration.
+- Improve battery charging and protection.
+- Enhance monitoring accuracy.
+- Improve the IoT dashboard.
+- Perform extended performance and reliability testing.
+
+## 👥 Team Project
+
+Developed collaboratively by an engineering student team.
 
 ---
-**Project:** SolarSync  
-**Field:** Embedded Systems | Renewable Energy | IoT
+
+**Project Name:** SolarSync  
+**Field:** Electrical Engineering | Embedded Systems | Renewable Energy | IoT
+![SolarSync Prototype](Images/SolarSync_Final_Prototype.jpeg)
